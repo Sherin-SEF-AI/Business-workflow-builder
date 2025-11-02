@@ -1,0 +1,145 @@
+.detail-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  margin-bottom: 32px;
+}
+
+.back-link {
+  color: #6B7280;
+  text-decoration: none;
+  font-size: 14px;
+  margin-bottom: 8px;
+  display: inline-block;
+}
+
+.back-link:hover {
+  color: #1E40AF;
+}
+
+.detail-header h1 {
+  color: #1F2937;
+  font-size: 32px;
+  margin: 8px 0;
+}
+
+.description {
+  color: #6B7280;
+  margin-top: 8px;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 12px;
+}
+
+.activate-btn,
+.deactivate-btn {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.activate-btn {
+  background-color: #10B981;
+  color: white;
+}
+
+.activate-btn:hover {
+  background-color: #059669;
+}
+
+.deactivate-btn {
+  background-color: #EF4444;
+  color: white;
+}
+
+.deactivate-btn:hover {
+  background-color: #DC2626;
+}
+
+.workflow-info {
+  display: grid;
+  gap: 24px;
+}
+
+.info-card {
+  background: white;
+  border: 1px solid #E5E7EB;
+  border-radius: 8px;
+  padding: 24px;
+}
+
+.info-card h2 {
+  color: #1F2937;
+  font-size: 20px;
+  margin-bottom: 16px;
+}
+
+.info-item {
+  margin-bottom: 12px;
+  color: #374151;
+  font-size: 14px;
+}
+
+.info-item strong {
+  color: #1F2937;
+}
+
+.steps-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.step-item {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  padding: 12px;
+  background-color: #F9FAFB;
+  border-radius: 6px;
+}
+
+.step-number {
+  width: 32px;
+  height: 32px;
+  background-color: #1E40AF;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.step-content {
+  flex: 1;
+}
+
+.step-type {
+  font-weight: 600;
+  color: #1F2937;
+  margin-bottom: 4px;
+  text-transform: capitalize;
+}
+
+.step-details {
+  color: #6B7280;
+  font-size: 12px;
+}
+
+.json-display {
+  background-color: #1F2937;
+  color: #E5E7EB;
+  padding: 16px;
+  border-radius: 6px;
+  overflow-x: auto;
+  font-size: 12px;
+  max-height: 600px;
+  overflow-y: auto;
+}

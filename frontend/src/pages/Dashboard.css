@@ -1,0 +1,130 @@
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 32px;
+}
+
+.dashboard-header h1 {
+  color: #1F2937;
+  font-size: 32px;
+}
+
+.create-btn {
+  padding: 12px 24px;
+  background-color: #1E40AF;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: 600;
+  transition: background-color 0.2s;
+}
+
+.create-btn:hover {
+  background-color: #1E3A8A;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 24px;
+  margin-bottom: 32px;
+}
+
+.stat-card {
+  background: white;
+  border: 1px solid #E5E7EB;
+  border-radius: 8px;
+  padding: 24px;
+}
+
+.stat-value {
+  font-size: 36px;
+  font-weight: 700;
+  color: #1E40AF;
+  margin-bottom: 8px;
+}
+
+.stat-label {
+  color: #6B7280;
+  font-size: 14px;
+}
+
+.dashboard-section {
+  background: white;
+  border: 1px solid #E5E7EB;
+  border-radius: 8px;
+  padding: 24px;
+}
+
+.dashboard-section h2 {
+  color: #1F2937;
+  font-size: 20px;
+  margin-bottom: 16px;
+}
+
+.executions-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.execution-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px;
+  border: 1px solid #E5E7EB;
+  border-radius: 6px;
+}
+
+.execution-info {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+
+.execution-id {
+  font-family: monospace;
+  color: #6B7280;
+  font-size: 14px;
+}
+
+.execution-status {
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.execution-status.success {
+  background-color: #D1FAE5;
+  color: #065F46;
+}
+
+.execution-status.failed {
+  background-color: #FEE2E2;
+  color: #991B1B;
+}
+
+.execution-status.running {
+  background-color: #DBEAFE;
+  color: #1E40AF;
+}
+
+.execution-status.pending {
+  background-color: #F3F4F6;
+  color: #6B7280;
+}
+
+.execution-time {
+  color: #6B7280;
+  font-size: 14px;
+}
+
+.empty-state {
+  color: #6B7280;
+  text-align: center;
+  padding: 40px;
+}

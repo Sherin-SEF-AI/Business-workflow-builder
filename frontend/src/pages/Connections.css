@@ -1,0 +1,70 @@
+.connections-page h1 {
+  color: #1F2937;
+  font-size: 32px;
+  margin-bottom: 8px;
+}
+
+.subtitle {
+  color: #6B7280;
+  margin-bottom: 32px;
+}
+
+.apps-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 24px;
+}
+
+.app-card {
+  background: white;
+  border: 1px solid #E5E7EB;
+  border-radius: 8px;
+  padding: 24px;
+}
+
+.app-header {
+  display: flex;
+  gap: 16px;
+  align-items: start;
+  margin-bottom: 16px;
+}
+
+.app-icon {
+  font-size: 32px;
+}
+
+.app-header h3 {
+  color: #1F2937;
+  font-size: 18px;
+  margin: 0 0 4px 0;
+}
+
+.connection-status {
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.connection-status.connected {
+  color: #10B981;
+}
+
+.connection-status.disconnected {
+  color: #6B7280;
+}
+
+.connect-btn {
+  width: 100%;
+  padding: 10px;
+  background-color: #1E40AF;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.connect-btn:hover {
+  background-color: #1E3A8A;
+}
